@@ -1,0 +1,17 @@
+{
+  "name": "less_exercicio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "less": "less-watch-compiler ./source/styles ./build/styles main.less",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "less": "^4.4.2",
+    "less-watch": "^1.0.0",
+    "less-watch-compiler": "^1.16.3"
+  }
+}
